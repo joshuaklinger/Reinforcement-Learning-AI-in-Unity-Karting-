@@ -1,0 +1,12 @@
+# System files
+.DS_Store
+__pycache__/
+.onnx.meta
+KartingChallenge_timers.json
+.onnx.meta
+KartingChallenge_timers.json
+.idea/
+config.json
+.vscode/
+UnityProjectBuilds/
+agent_training/UnityProjectBuilds/

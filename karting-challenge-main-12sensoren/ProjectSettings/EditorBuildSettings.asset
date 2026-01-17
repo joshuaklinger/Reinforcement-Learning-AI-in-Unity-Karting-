@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Karting/Scenes/KartingChallenge.unity
+    guid: bea19739acbee47d587cf983ecd71b10
+  - enabled: 0
+    path: Assets/Karting/Scenes/MA_KartingChallenge.unity
+    guid: f7f751abefb4c45d09d4c9b595fa9801
+  - enabled: 0
+    path: Assets/Karting/Scenes/ComplexScene.unity
+    guid: 04adca46e6da14e70b7b39e5da7fbe2c
+  - enabled: 0
+    path: Assets/Karting/Scenes/ComplexOhneBuckel.unity
+    guid: 3795a9ad706954ff8950b90d3e5adbbf
+  - enabled: 0
+    path: Assets/Karting/Scenes/Oval.unity
+    guid: 7d93c83b78cb54ca28c7f919063b8968
+  - enabled: 0
+    path: Assets/Karting/Scenes/Winding.unity
+    guid: b4994241bf6a941749a1edd54198a059
+  - enabled: 1
+    path: Assets/Karting/Scenes/Evaluation.unity
+    guid: 36e58b9d4df5346b9921b38abf0563c8
+  m_configObjects: {}
